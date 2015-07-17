@@ -5,6 +5,7 @@ Google API has a set of attributes it uses to fill the contact information, I ha
 `givenName`  
 `familyName`  
 `fullName`  
+`notes`  
 `eaddress`  
 `displayName`  
 `eaddress2`  
@@ -21,7 +22,7 @@ Google API has a set of attributes it uses to fill the contact information, I ha
 I have allowed the script to read all of these attributes and send them in the API request, however in the case of not filling all the attributes with the correct information, it is recommended to fill at least some place holder to avoid null exceptions (just until I manage to fix this by doing validation before passing the data to the API)  
 
 By this, the general formatting for the CSV file should be as follows:  
-`givenName,familyName,fullName,eaddress,displayName,eaddress2,phoneNumber,phoneNumber2,imaddress,city,street,region,postcode,country,formattedAddress  `
+`givenName,familyName,fullName,notes,eaddress,displayName,eaddress2,phoneNumber,phoneNumber2,imaddress,city,street,region,postcode,country,formattedAddress  `
 
 Please note that there should be no headers in the file, so the first row should be the actual data already...  
 
