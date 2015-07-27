@@ -24,6 +24,17 @@ I have allowed the script to read all of these attributes and send them in the A
 By this, the general formatting for the CSV file should be as follows:  
 `givenName,familyName,fullName,notes,eaddress,displayName,eaddress2,phoneNumber,phoneNumber2,imaddress,city,street,region,postcode,country,formattedAddress  `
 
+Please keep in mind the following fields MUST have values and cannot be left empty, otherwise the script will not complete:
+`givenName`
+`familyName`
+`fullName`
+`phoneNumber`
+`phoneNumber2`
+`city`
+`street`
+`region`
+`postcode`
+
 Please note that there should be no headers in the file, so the first row should be the actual data already...  
 
 Once the file is ready, it should be put in the same directory with the script file along with the client_secrets.json file as well.
